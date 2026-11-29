@@ -68,15 +68,17 @@ function makeEvents(vault: Omit<Vault, 'events' | 'token'>): VaultEvent[] {
 }
 
 function vault(
-  partial: Omit<Vault, 'token' | 'events' | 'createdAt' | 'totalDeposited'> & {
+  partial: Omit<Vault, 'token' | 'events' | 'createdAt' | 'totalDeposited' | 'bump'> & {
     totalDeposited?: bigint;
     createdAt?: number;
+    bump?: number;
   }
 ): Vault {
   const total = partial.totalDeposited ?? partial.amountPerPeriod * BigInt(partial.numPeriods);
   const token = SUPPORTED_TOKENS.find((t) => t.mint === partial.mint) ?? SUPPORTED_TOKENS[0];
   const base: Omit<Vault, 'events' | 'token'> = {
     ...partial,
+    bump: partial.bump ?? 254,
     totalDeposited: total,
     createdAt: partial.createdAt ?? partial.startTime - 60,
   };

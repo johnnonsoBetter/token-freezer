@@ -457,7 +457,7 @@ function ImmutabilityPanel() {
     <Card className="overflow-hidden border-success/20 bg-success/5">
       <div className="border-b border-success/20 p-5">
         <div className="flex items-center gap-2">
-          <ShieldCheck className="h-4.5 w-4.5 text-success" />
+          <ShieldCheck className="h-4 w-4 text-success" />
           <h2 className="font-display text-sm font-semibold">Verify immutability</h2>
         </div>
         <p className="mt-1 text-xs text-muted-foreground">
@@ -497,7 +497,7 @@ function RiskPanel() {
   return (
     <Card className="border-warning/20 bg-warning/5 p-5">
       <div className="flex items-center gap-2">
-        <AlertCircle className="h-4.5 w-4.5 text-warning" />
+        <AlertCircle className="h-4 w-4 text-warning" />
         <h2 className="font-display text-sm font-semibold">What this vault cannot do</h2>
       </div>
       <div className="mt-3 space-y-2.5 text-xs text-muted-foreground">

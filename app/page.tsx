@@ -102,7 +102,7 @@ function HeroVisual() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2.5">
               <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-primary/20 to-primary/5 ring-1 ring-primary/30">
-                <Droplets className="h-4.5 w-4.5 text-primary" />
+                <Droplets className="h-4 w-4 text-primary" />
               </div>
               <div>
                 <p className="font-display text-sm font-semibold">USDC · Daily · 30 periods</p>

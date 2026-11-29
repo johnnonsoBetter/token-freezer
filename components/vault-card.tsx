@@ -50,7 +50,7 @@ export function VaultCard({ vault, index = 0 }: { vault: Vault; index?: number }
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 ring-1 ring-primary/30">
-              <Lock className="h-4.5 w-4.5 text-primary" />
+              <Lock className="h-4 w-4 text-primary" />
             </div>
             <div>
               <p className="font-display text-sm font-semibold">
